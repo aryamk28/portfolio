@@ -78,7 +78,7 @@ export default function Projects() {
             key={filter}
             onClick={() => setActiveFilter(filter)}
             className={`transition font-medium ${activeFilter === filter
-              ? "text-violet-600"
+              ? "text-blue-600"
               : "text-gray-600 hover:text-violet-400"
               }`}
           >

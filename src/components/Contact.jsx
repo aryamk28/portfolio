@@ -33,7 +33,7 @@ export default function Contact() {
     <div className="w-full" style={{ backgroundColor: "white", color: 'black' }}>
 
 
-      <div className="bg-[#5A46E8] py-20 text-center text-white">
+      <div className=" py-20 text-center text-white bg-blue-600">
         <motion.h1
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}

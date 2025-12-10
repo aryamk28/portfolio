@@ -4,7 +4,7 @@ import { FaAward, FaFolderOpen, FaHeadset, FaDownload } from "react-icons/fa";
 export default function About() {
     return (
         <section id="home" className="pt-24 pb-20 bg-white">
-            {/* Section Header */}
+
             <div className="text-center mb-16">
                 <h2 className="text-4xl font-bold text-gray-900">About Me</h2>
                 <p className="text-gray-500 mt-2">My Introduction</p>
@@ -29,7 +29,7 @@ export default function About() {
 
                         {/* Experience */}
                         <div className="text-center">
-                            <FaAward className="text-purple-600 text-4xl mx-auto mb-2" />
+                            <FaAward className="text-blue-600 text-4xl mx-auto mb-2" />
                             <h3 className="font-bold text-xl" style={{ color: "black" }}>0</h3>
                             <p className="text-gray-500 text-sm leading-tight">
                                 Years <br /> Experience
@@ -38,7 +38,7 @@ export default function About() {
 
 
                         <div className="text-center">
-                            <FaFolderOpen className="text-purple-600 text-4xl mx-auto mb-2" />
+                            <FaFolderOpen className="text-blue-600 text-4xl mx-auto mb-2" />
                             <h3 className="font-bold text-xl" style={{ color: "black" }}>04 +</h3>
                             <p className="text-gray-500 text-sm leading-tight">
                                 Completed <br /> Projects
@@ -47,7 +47,7 @@ export default function About() {
 
 
                         <div className="text-center">
-                            <FaHeadset className="text-purple-600 text-4xl mx-auto mb-2" />
+                            <FaHeadset className="text-blue-600 text-4xl mx-auto mb-2" />
                             <h3 className="font-bold text-xl" style={{ color: "black" }}>24/7</h3>
                             <p className="text-gray-500 text-sm leading-tight">
                                 Online <br /> Support
@@ -70,7 +70,7 @@ export default function About() {
                     <a
                         href="/Resume_Arya_MK.pdf.pdf"
                         download
-                        className="inline-flex items-center px-6 py-3 bg-purple-600 text-white rounded-xl shadow-md hover:bg-purple-700 transition"
+                        className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-xl shadow-md hover:bg-purple-700 transition"
                     >
                         <FaDownload className="mr-2" />
                         Download Resume
