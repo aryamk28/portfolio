@@ -2,72 +2,76 @@
 
 
 
-
-import React, { useState } from "react";
-import { FaGraduationCap, FaCalendarAlt } from "react-icons/fa";
+import { FaCalendarAlt, FaGraduationCap } from "react-icons/fa";
 
 const Qualification = () => {
-  const [activeTab, setActiveTab] = useState("education");
-
   return (
-    <section className="qualification section" id="qualification" style={{ backgroundColor: "white", color: "black" }}>
-      <h2 className="section__title">Qualification</h2>
-      <span className="section__subtitle">My personal journey</span>
+    <section className="py-20" style={{ backgroundColor: "white", color: "black" }}>
+      <div className="max-w-5xl mx-auto px-4">
 
 
-      <div className="qualification__tabs">
-        <div
-          className={
-            activeTab === "education"
-              ? "qualification__button qualification__active button--flex"
-              : "qualification__button button--flex"
-          }
-          onClick={() => setActiveTab("education")}
-        >
-          <FaGraduationCap className="qualification__icon" />
-          Education
+        <h1 className="text-center text-4xl font-bold">Qualification</h1>
+        <p className="text-center text-blue-600 mt-1">My personal journey</p>
+
+        <div className="flex justify-center mt-10">
+          <h2 className="text-xl font-semibold flex items-center gap-2 text-blue-600 border-b-2 border-blue-600 pb-1">
+            <FaGraduationCap /> Education
+          </h2>
         </div>
 
 
-      </div>
+        <div className="relative mt-16">
 
 
-      <div className="qualification__sections">
+          <div className="absolute left-1/2 top-0 h-full w-[2px] bg-blue-600 transform -translate-x-1/2"></div>
 
 
-        <div
-          className={
-            activeTab === "education"
-              ? "qualification__content qualification__content-active"
-              : "qualification__content"
-          }
-        >
-          <div className="qualification__data">
-            <div>
-              <h3 className="qualification__title">
+          <div className="flex justify-start w-full">
+            <div className="w-1/2 pr-16 text-right">
+
+              <h3 className="text-xl font-semibold">
                 BCA - Bachelor Computer Applications
               </h3>
-              <span className="qualification__subtitle">
-                Kannur University
-              </span>
-              <div className="qualification__calendar">
-                <FaCalendarAlt /> Jun 2022 - Mar 2025
-              </div>
+              <p className="text-gray-500">Kannur University</p>
+
+              <p className="text-gray-600 flex justify-end items-center gap-2 mt-2">
+                <FaCalendarAlt /> Jun 2022 – Mar 2025
+              </p>
             </div>
 
-            <div>
-              <span className="qualification__rounder"></span>
-              <span className="qualification__line"></span>
+
+            <div className="relative">
+              <div className="w-5 h-5 bg-blue-600 rounded-full absolute top-0 left-[-10px]"></div>
+            </div>
+
+            <div className="w-1/2"></div>
+          </div>
+
+          <div className="flex justify-start w-full mt-20">
+            <div className="w-1/2"></div>
+
+
+            <div className="relative">
+              <div className="w-5 h-5 bg-blue-600 rounded-full absolute top-1 right-[-10px]"></div>
+            </div>
+
+            <div className="w-1/2 pl-16 text-left">
+
+              <h3 className="text-xl font-semibold">
+                Java Full Stack Development Intern
+              </h3>
+              <p className="text-gray-500">B-Learn, Banglore</p>
+
+              <p className="text-gray-600 flex items-center gap-2 mt-2">
+                <FaCalendarAlt /> May 2025
+              </p>
             </div>
           </div>
+
         </div>
-
-
-
       </div>
     </section>
   );
 };
 
 export default Qualification;
-

@@ -1,13 +1,7 @@
 
-
-
-
-
-
-
-
 import React, { useState } from "react";
 import { motion } from "framer-motion";
+import { FaArrowRight } from "react-icons/fa";
 
 const projectsData = [
   {
@@ -15,7 +9,7 @@ const projectsData = [
     title: "Double C&B",
     category: "Web",
     img: "db.png",
-    demo: "https://example.com",
+    demo: "https://github.com/aryamk28/bootstrap_example/blob/main/bootwrk2p2.html",
   },
   {
     id: 2,
@@ -36,7 +30,7 @@ const projectsData = [
     title: "Plant UI",
     category: "Web",
     img: "plant.png",
-    demo: "https://example.com",
+    demo: "https://github.com/aryamk28/html1_example/blob/main/figma.html",
   },
   {
     id: 5,
@@ -50,7 +44,7 @@ const projectsData = [
     title: "Portfolio",
     category: "Web",
     img: "portfolio.png",
-    demo: "https://example.com",
+    demo: "http://localhost:5173/portfolio-arya/#projects",
   },
 ];
 
@@ -109,6 +103,10 @@ export default function Projects() {
             <h2 className="text-xl font-semibold">{project.title}</h2>
 
 
+            <a href={project.demo} target="_blank" rel="noopener noreferrer"
+              className="text-gray-600 flex items-center gap-2 mt-2 hover:text-blue-600">
+              Demo <FaArrowRight />
+            </a>
           </motion.div>
         ))}
       </div>
