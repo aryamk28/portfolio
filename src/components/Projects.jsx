@@ -44,7 +44,7 @@ const projectsData = [
     title: "Portfolio",
     category: "Web",
     img: "portfolio.png",
-    demo: "http://localhost:5173/portfolio-arya/#projects",
+    demo: "http://localhost:5173/portfolio/portfolio-arya/#projects",
   },
 ];
 

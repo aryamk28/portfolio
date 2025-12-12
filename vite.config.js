@@ -12,5 +12,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
     plugins: [react()],
-    base: '/portfolio-arya/' // <-- replace with your GitHub repo name
-})
+    base: '/portfolio/' // <-- replace with your GitHub repo name
+});
