@@ -49,7 +49,7 @@ const projectsData = [
     title: "Portfolio",
     category: "Web",
     img: "portfolio.png",
-    code: "https://github.com/aryamk28/portfolio",
+    code: "https://aryamk28.github.io/portfolio/",
     demo: ""
   },
 ];
