@@ -26,7 +26,7 @@ export default function Skills() {
             <div className="flex items-start space-x-3" style={{ color: "black", marginRight: "90px" }}>
               <FaCheckCircle className="text-blue-500 " />
               <div>
-                <h4 style={{ color: "black" }}>HTML</h4>
+                <h4 className="font-medium">HTML</h4>
                 <p className="text-gray-500 text-sm">Advanced</p>
               </div>
             </div>
@@ -35,7 +35,7 @@ export default function Skills() {
             <div className="flex items-start space-x-3" style={{ color: "black" }}>
               <FaCheckCircle className="text-blue-500 mt-1" />
               <div>
-                <h4 >Bootstrap</h4>
+                <h4 className="font-medium" >Bootstrap</h4>
                 <p className="text-gray-500 text-sm">Advanced</p>
               </div>
             </div>

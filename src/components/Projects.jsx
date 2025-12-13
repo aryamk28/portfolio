@@ -9,42 +9,48 @@ const projectsData = [
     title: "Double C&B",
     category: "Web",
     img: "db.png",
-    demo: "https://github.com/aryamk28/bootstrap_example/blob/main/bootwrk2p2.html",
+    code: "https://github.com/aryamk28/bootstrap_example/blob/main/bootwrk2p2.html",
+    demo: ""
   },
   {
     id: 2,
-    title: "Calculator",
-    category: "App",
-    img: "calc.png",
-    demo: "https://example.com",
+    title: "StarBucks",
+    category: "Web",
+    img: "star.png",
+    code: "https://github.com/aryamk28/bootstrap_example/blob/main/starbucks.html",
+    demo: ""
   },
   {
     id: 3,
     title: "Expense Tracker",
     category: "App",
     img: "exp.png",
-    demo: "https://example.com",
+    code: "https://github.com/aryamk28/expensetracker",
+    demo: ""
   },
   {
     id: 4,
     title: "Plant UI",
     category: "Web",
     img: "plant.png",
-    demo: "https://github.com/aryamk28/html1_example/blob/main/figma.html",
+    code: "https://github.com/aryamk28/html1_example/blob/main/figma.html",
+    demo: ""
   },
   {
     id: 5,
     title: "Todo App",
     category: "App",
     img: "todo.png",
-    demo: "https://example.com",
+    code: "https://github.com/aryamk28/javascript_example/blob/main/todolist.html",
+    demo: ""
   },
   {
     id: 6,
     title: "Portfolio",
     category: "Web",
     img: "portfolio.png",
-    demo: "http://localhost:5173/portfolio/portfolio-arya/#projects",
+    code: "https://github.com/aryamk28/portfolio",
+    demo: ""
   },
 ];
 
@@ -102,11 +108,25 @@ export default function Projects() {
 
             <h2 className="text-xl font-semibold">{project.title}</h2>
 
-
-            <a href={project.demo} target="_blank" rel="noopener noreferrer"
-              className="text-gray-600 flex items-center gap-2 mt-2 hover:text-blue-600">
-              Demo <FaArrowRight />
-            </a>
+            <div >
+              <a
+                href={project.code}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 inline-flex items-center gap-2 px-3 py-1 rounded-2xl bg-blue-400 text-white font-medium hover:bg-blue-500 transition"
+              >
+                Code <FaArrowRight />
+              </a>
+              <a
+                href={project.demo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 inline-flex items-center gap-2 px-3 py-1 rounded-2xl bg-blue-400 text-white font-medium hover:bg-blue-500 transition"
+                style={{ marginLeft: "105px" }}
+              >
+                Demo <FaArrowRight />
+              </a>
+            </div>
           </motion.div>
         ))}
       </div>

@@ -68,7 +68,7 @@ export default function About() {
 
 
                     <a
-                        href="/Resume_Arya_MK.pdf.pdf"
+                        href="Resume_Arya_MK.pdf.pdf"
                         download
                         className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-xl shadow-md hover:bg-purple-700 transition"
                     >
