@@ -9,48 +9,48 @@ const projectsData = [
     title: "Double C&B",
     category: "Web",
     img: "db.png",
-    code: "https://github.com/aryamk28/bootstrap_example/blob/main/bootwrk2p2.html",
-    demo: ""
+    code: "https://github.com/aryamk28/cheese",
+    demo: "https://aryamk28.github.io/cheese/"
   },
   {
     id: 2,
     title: "StarBucks",
     category: "Web",
     img: "star.png",
-    code: "https://github.com/aryamk28/bootstrap_example/blob/main/starbucks.html",
-    demo: ""
+    code: "https://github.com/aryamk28/starbucks",
+    demo: "https://aryamk28.github.io/starbucks/"
   },
   {
     id: 3,
     title: "Expense Tracker",
     category: "App",
     img: "exp.png",
-    code: "https://github.com/aryamk28/expensetracker",
-    demo: ""
+    code: "https://github.com/aryamk28/expense-tracker",
+    demo: "https://aryamk28.github.io/expense-tracker/"
   },
   {
     id: 4,
     title: "Plant UI",
     category: "Web",
     img: "plant.png",
-    code: "https://github.com/aryamk28/html1_example/blob/main/figma.html",
-    demo: ""
+    code: "https://github.com/aryamk28/plants",
+    demo: "https://aryamk28.github.io/plants/"
   },
   {
     id: 5,
     title: "Todo App",
     category: "App",
     img: "todo.png",
-    code: "https://github.com/aryamk28/javascript_example/blob/main/todolist.html",
-    demo: ""
+    code: "https://github.com/aryamk28/todo",
+    demo: "https://aryamk28.github.io/todo/"
   },
   {
     id: 6,
     title: "Portfolio",
     category: "Web",
     img: "portfolio.png",
-    code: "https://aryamk28.github.io/portfolio/",
-    demo: ""
+    code: "https://github.com/aryamk28/portfolio",
+    demo: "https://aryamk28.github.io/portfolio/"
   },
 ];
 
