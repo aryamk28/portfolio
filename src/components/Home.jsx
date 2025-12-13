@@ -14,6 +14,7 @@ export default function Home() {
             id="home"
             className="min-h-screen flex items-center px-6 md:px-20 lg:px-32 bg-[#fafafa]"
         >
+            <br /><br /><br />
             <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
 
                 {/* LEFT CONTENT */}
@@ -23,7 +24,7 @@ export default function Home() {
                     transition={{ duration: 0.6 }}
                     className="flex flex-col space-y-6"
                 >
-
+                    <br /><br /><br /><br />
 
                     <h1 className="text-4xl md:text-6xl flex items-center gap-4 text-black">
                         Hi, I am Arya

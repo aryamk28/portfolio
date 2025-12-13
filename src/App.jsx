@@ -13,8 +13,8 @@ import Footer from "./components/Footer";
 export default function App() {
   return (
     <div>
-      <section ><Header /></section>
-      <br /><br />
+      <section className="py-0" ><Header /></section>
+      <br /><br /><br />
       <section id="home" className="py-0"><Home /></section>
       <section id="about" className="py-0"><About /></section>
       <section id='skills' className='py-0'><Skills /></section>
